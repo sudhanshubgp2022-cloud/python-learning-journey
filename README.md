@@ -40,10 +40,11 @@ problem-solving and hands-on projects.
 
 | Project | File |
 |---|---|
-| Floyd's Triangle | [View Code](floyd_triangle.py) |
-| Marks Calculator | [View Code](marks_calci_func.py) |
-| Password Program | [View Code](password.py) |
-| Student Management System | [View Code](student_management.py) |
+| Floyd's Triangle |  
+| Marks Calculator |
+| Password Program |
+| Student Management System |
+|updated version 3 of student management system | 
 
 ## ⚙️ Technologies and Tools
 
