@@ -30,8 +30,8 @@ problem-solving and hands-on projects.
 - [x] Conditional Statements
 - [x] Loops
 - [x] Lists and Dictionaries
-- [ ] Exception Handling
-- [ ] File Handling
+- [x] Exception Handling
+- [x] File Handling
 - [ ] Object-Oriented Programming
 - [ ] APIs
 - [ ] Advanced Python
